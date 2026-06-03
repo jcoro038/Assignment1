@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"exercise1","l":"Animal"},{"p":"exercise1","l":"AnimalTest"},{"p":"exercise1","l":"Bird"},{"p":"exercise1","l":"Dog"},{"p":"exercise1","l":"Mammal"},{"p":"exercise1","l":"Parrot"},{"p":"exercise1","l":"SoundsMaker"}];updateSearchResults();
